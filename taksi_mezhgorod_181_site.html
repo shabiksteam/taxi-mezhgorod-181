@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Такси Межгород 181 — междугородние поездки и трансфер. Оставьте заявку онлайн и уточните стоимость маршрута.">
+  <title>Такси Межгород 181 — заказ междугороднего трансфера</title>
+  <style>
+    :root{--navy:#10243b;--navy2:#183653;--yellow:#ffc800;--blue:#168de2;--purple:#5135e8;--white:#fff;--muted:#dbe5ef}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#eef3f8;color:#10243b}
+    header{background:var(--navy);color:#fff;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .brand{font-weight:900;font-size:clamp(22px,3vw,34px);line-height:1.05}.brand span{color:var(--yellow)}.tag{font-size:14px;color:#dbe5ef;margin-top:5px}
+    nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:bold}
+    .social{display:flex;gap:10px}.btn{display:inline-block;border:0;border-radius:12px;padding:13px 18px;font-weight:800;text-decoration:none;cursor:pointer;text-align:center}
+    .tg{background:var(--yellow);color:#10243b}.max{background:var(--purple);color:white}
+    .hero{background:linear-gradient(115deg,rgba(10,27,46,.97),rgba(17,45,71,.82)),linear-gradient(135deg,#203d59,#6d8496);color:white;padding:45px 5% 30px}
+    .hero-grid{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}
+    h1{font-size:clamp(34px,5vw,62px);line-height:1.03;margin:0 0 18px}h1 span{color:var(--yellow)}.lead{font-size:20px;line-height:1.5;color:#e4edf5}
+    .car{margin-top:22px;border-radius:18px;padding:28px;background:linear-gradient(135deg,#263f58,#0b1725);font-size:clamp(55px,9vw,100px);text-align:center;box-shadow:inset 0 0 0 1px #ffffff18}.car small{display:block;font-size:14px;color:#dbe5ef;margin-top:8px}
+    .form-card{background:white;color:var(--navy);border-radius:20px;padding:25px;box-shadow:0 15px 40px #0003}.form-card h2{margin:0 0 18px;font-size:26px}
+    label{display:block;font-weight:bold;font-size:14px;margin:12px 0 6px}input,select,textarea{width:100%;padding:13px;border:1px solid #c8d5e3;border-radius:10px;font:inherit;background:#f8fafc;color:#10243b}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.submit{width:100%;background:var(--yellow);color:var(--navy);font-size:17px;margin-top:16px}.hint{font-size:12px;color:#5a6c7d;line-height:1.4;margin-top:10px}
+    .features{max-width:1200px;margin:25px auto;padding:0 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.feature{background:var(--navy);color:white;border-radius:14px;padding:20px}.feature b{display:block;color:var(--yellow);font-size:18px;margin-bottom:8px}
+    section.routes{padding:30px 5%;max-width:1200px;margin:auto}.routes h2{font-size:28px}.route-list{display:flex;flex-wrap:wrap;gap:10px}.route{background:#dce7f1;border-radius:10px;padding:13px 17px;font-weight:bold}
+    footer{background:var(--navy);color:white;padding:28px 5%;text-align:center}.foot-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:15px 0}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}nav{width:100%}}
+    @media(max-width:520px){header{padding:15px}.hero{padding:28px 15px}.features{padding:0 15px;grid-template-columns:1fr 1fr}.form-card{padding:18px}.two{grid-template-columns:1fr}.lead{font-size:17px}}
+  </style>
+</head>
+<body>
+<header>
+  <div><div class="brand">🚕 Такси <span>Межгород 181</span></div><div class="tag">Трансфер по межгороду</div></div>
+  <nav><a href="#order">Заказать</a><a href="#routes">Направления</a><a href="#contacts">Контакты</a></nav>
+  <div class="social"><a class="btn tg" href="https://t.me/lnr_taxi" target="_blank" rel="noopener">Telegram</a><a class="btn max" href="https://max.ru/u/f9LHodD0cOKEY70TwA_Dl_CM-U6wFQyMMzvueu7qhrgkYNLrE50mp62coLA" target="_blank" rel="noopener">MAX</a></div>
+</header>
+<main>
+  <div class="hero">
+    <div class="hero-grid">
+      <div>
+        <h1>Междугороднее такси<br><span>Такси Межгород 181</span></h1>
+        <p class="lead">Комфортные поездки на любые расстояния. Оставьте заявку — обсудим маршрут, время и стоимость поездки.</p>
+        <div class="car" aria-label="Автомобиль такси">🚘<small>Комфорт • Трансфер • Межгород</small></div>
+      </div>
+      <div class="form-card" id="order">
+        <h2>🗓 Заказать поездку</h2>
+        <form id="orderForm">
+          <div class="two">
+            <div><label for="from">Откуда?</label><input id="from" name="from" placeholder="Город / адрес" required></div>
+            <div><label for="to">Куда?</label><input id="to" name="to" placeholder="Город / адрес" required></div>
+          </div>
+          <label for="date">Дата поездки</label><input id="date" name="date" type="date" required>
+          <div class="two">
+            <div><label for="time">Время</label><input id="time" name="time" type="time"></div>
+            <div><label for="passengers">Пассажиры</label><select id="passengers" name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5 и более</option></select></div>
+          </div>
+          <label for="luggage">Багаж</label><select id="luggage" name="luggage"><option>Нет / небольшой</option><option>Средний</option><option>Большой</option><option>Несколько сумок / чемоданов</option></select>
+          <label for="name">Ваше имя</label><input id="name" name="name" placeholder="Как к вам обращаться" required>
+          <label for="phone">Телефон для связи</label><input id="phone" name="phone" type="tel" placeholder="+7..." required>
+          <label for="comment">Комментарий (необязательно)</label><textarea id="comment" name="comment" rows="2" placeholder="Детали поездки, адрес или пожелания"></textarea>
+          <button class="btn submit" type="submit">Отправить заявку в Telegram</button>
+          <div class="hint">После нажатия откроется Telegram с подготовленным текстом заявки. Проверьте его и отправьте сообщение. Отправка не происходит автоматически.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <div class="features">
+    <div class="feature"><b>✓ Безопасно</b>Внимание к комфорту пассажиров</div>
+    <div class="feature"><b>◷ Удобно</b>Поездка по согласованному времени</div>
+    <div class="feature"><b>🚘 Комфортно</b>Межгородские поездки и трансфер</div>
+    <div class="feature"><b>₽ Выгодно</b>Стоимость уточняется до поездки</div>
+  </div>
+  <section class="routes" id="routes">
+    <h2>Основные направления</h2>
+    <div class="route-list"><div class="route">ЛНР</div><div class="route">ДНР</div><div class="route">Запорожская область</div><div class="route">Херсонская область</div><div class="route">Крым</div><div class="route">Новые территории</div></div>
+    <p>Другие города и маршруты — уточняйте при заказе.</p>
+  </section>
+</main>
+<footer id="contacts">
+  <strong>Такси Межгород 181 — ваш надёжный попутчик на маршруте!</strong>
+  <div class="foot-links"><a class="btn tg" href="https://t.me/lnr_taxi" target="_blank" rel="noopener">Написать в Telegram</a><a class="btn max" href="https://max.ru/u/f9LHodD0cOKEY70TwA_Dl_CM-U6wFQyMMzvueu7qhrgkYNLrE50mp62coLA" target="_blank" rel="noopener">Написать в MAX</a></div>
+  <small>Сайт-визитка и форма предварительной заявки. Стоимость и возможность поездки подтверждаются при связи.</small>
+</footer>
+<script>
+  const form = document.getElementById('orderForm');
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const d = new FormData(form);
+    const message = [
+      'Здравствуйте! Хочу заказать поездку — Такси Межгород 181.',
+      'Откуда: ' + d.get('from'),
+      'Куда: ' + d.get('to'),
+      'Дата: ' + d.get('date'),
+      'Время: ' + (d.get('time') || 'не указано'),
+      'Пассажиры: ' + d.get('passengers'),
+      'Багаж: ' + d.get('luggage'),
+      'Имя: ' + d.get('name'),
+      'Телефон: ' + d.get('phone'),
+      'Комментарий: ' + (d.get('comment') || 'нет')
+    ].join('\\n');
+    window.open('https://t.me/lnr_taxi?text=' + encodeURIComponent(message), '_blank');
+  });
+  document.getElementById('date').min = new Date().toISOString().split('T')[0];
+</script>
+</body>
+</html>
