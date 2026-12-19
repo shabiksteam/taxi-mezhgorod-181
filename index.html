@@ -96,7 +96,7 @@
       'Имя: ' + d.get('name'),
       'Телефон: ' + d.get('phone'),
       'Комментарий: ' + (d.get('comment') || 'нет')
-    ].join('\\n');
+    ].join('\n');
     window.open('https://t.me/lnr_taxi?text=' + encodeURIComponent(message), '_blank');
   });
   document.getElementById('date').min = new Date().toISOString().split('T')[0];
